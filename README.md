@@ -19,7 +19,7 @@ Mahasiswa S1 Sistem Informasi di Universitas Bina Sarana Informatika yang senang
 <h3><picture><source media="(max-width: 600px)" srcset="assets/judul-proyek-mobile.svg"><img src="assets/judul-proyek.svg" width="100%" alt="Proyek Pilihan"></picture></h3>
 
 <p align="center">
-  <a href="https://baricomp4ny.github.io/silvi/"><img src="assets/proyek-silvi.svg" width="400" alt="SILVI: sistem peminjaman alat laboratorium berbasis QR Code"></a>
+  <a href="https://baricomp4ny.github.io/silvi/"><img src="assets/proyek-silvi.svg" width="400" alt="ALISA SV: sistem peminjaman alat laboratorium berbasis QR Code"></a>
   <a href="https://baricomp4ny.github.io/#proyek"><img src="assets/proyek-aura.svg" width="400" alt="AURA: sistem informasi ujian, sudah digunakan"></a>
   <a href="https://baricomp4ny.github.io/EDU-HARMONY/"><img src="assets/proyek-edu-harmony.svg" width="400" alt="Edu-Harmony: website edukasi"></a>
   <a href="https://baricomp4ny.github.io/tokoonline/"><img src="assets/proyek-toko-online.svg" width="400" alt="Toko Online: website e-commerce"></a>
