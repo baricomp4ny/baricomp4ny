@@ -9,12 +9,16 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="assets/judul-tentang-mobile.svg"><img src="assets/judul-tentang.svg" width="100%" alt="Tentang Saya"></picture></h3>
 
+<div align="justify">
+
 Mahasiswa S1 Sistem Informasi di Universitas Bina Sarana Informatika yang senang merancang sistem dari sisi pengguna dan data.
 
 - **Lokasi:** Kota Bogor, Indonesia
 - **Sedang dipelajari:** Laravel
 - **Sedang dikerjakan:** Campus Navigator, navigasi dalam gedung kampus dengan panorama 360° dan rute otomatis (algoritma Dijkstra)
 - **Terbuka untuk:** magang dan kolaborasi
+
+</div>
 
 <h3><picture><source media="(max-width: 600px)" srcset="assets/judul-proyek-mobile.svg"><img src="assets/judul-proyek.svg" width="100%" alt="Proyek Pilihan"></picture></h3>
 
@@ -37,4 +41,8 @@ Mahasiswa S1 Sistem Informasi di Universitas Bina Sarana Informatika yang senang
 
 <h3><picture><source media="(max-width: 600px)" srcset="assets/judul-kontak-mobile.svg"><img src="assets/judul-kontak.svg" width="100%" alt="Mari Bekerja Sama"></picture></h3>
 
+<div align="justify">
+
 Punya kesempatan magang atau ide proyek? Hubungi saya lewat [email](mailto:muhammadfikribari@gmail.com) atau [LinkedIn](https://www.linkedin.com/in/muhammad-fikri-bari-199697366).
+
+</div>
